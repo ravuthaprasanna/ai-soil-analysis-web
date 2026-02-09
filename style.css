@@ -1,0 +1,107 @@
+/* 🌾 LOGIN PAGE BACKGROUND */
+body.bg {
+  background-image: url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6");
+  background-size: cover;
+  background-position: center;
+
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: Arial, sans-serif;
+}
+
+/* 📦 LOGIN BOX (CENTER CARD) */
+.box {
+  background: rgba(255,255,255,0.85);
+  padding: 35px;
+  width: 360px;
+
+  border-radius: 20px;   /* 🔧 was 120px (too round) */
+  backdrop-filter: blur(10px);
+
+  color: #2e7d32;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+
+input {
+  font-size: 15px;
+}
+
+button {
+  background: #2e7d32;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1b5e20;
+}
+
+.container { display: flex; justify-content: space-between; padding: 20px; }
+.left { width: 70%; }
+.right { width: 25%; text-align: center; }
+
+.card {
+  background: #4CAF50;
+  color: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.thermometer {
+  width: 40px;
+  height: 250px;
+  background: #eee;
+  margin: 20px auto;
+  border-radius: 20px;
+  position: relative;
+  border: 2px solid #333;
+  overflow: hidden;
+}
+
+.level {
+  width: 100%;
+  background: linear-gradient(to top, #2196F3, #00BCD4);
+  position: absolute;
+  bottom: 0;
+  transition: height 0.5s ease-in-out;
+}
+
+input, button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+/* 🌾 DASHBOARD BACKGROUND */
+body.dashboard-bg {
+  background-image: url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* 📦 DASHBOARD GLASS CONTAINER */
+.dashboard-box {
+  margin: 30px auto;
+  width: 95%;
+  max-width: 1200px;
+
+  background: rgba(255,255,255,0.88);
+  backdrop-filter: blur(10px);
+
+  border-radius: 20px;
+  padding: 25px;
+
+  box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}

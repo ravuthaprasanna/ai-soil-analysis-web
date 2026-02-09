@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<!-- ✅ ONLY ADD class -->
+<body class="dashboard-bg">
+
+<!-- ✅ ONLY ADD wrapper -->
+<div class="dashboard-box">
+
+<h1>🌾 Soil Dashboard</h1>
+
+<div class="container">
+
+  <div class="left">
+    <div class="card">
+      <img src="images/nitrogen.jpg">
+      <p>Nitrogen: <span id="N">--</span></p>
+      <p id="Nchange"></p>
+    </div>
+
+    <div class="card">
+      <img src="images/phosphorus.jpg">
+      <p>Phosphorus: <span id="P">--</span></p>
+      <p id="Pchange"></p>
+    </div>
+
+    <div class="card">
+      <img src="images/potassium.jpg">
+      <p>Potassium: <span id="K">--</span></p>
+      <p id="Kchange"></p>
+    </div>
+
+    <canvas id="npkChart"></canvas>
+  </div>
+
+  <div class="right">
+    <h3>🌧️ SOIL Moisture</h3>
+    <div class="thermometer">
+      <div class="level" id="moistureLevel"></div>
+    </div>
+    <p><span id="Moisture">--</span>%</p>
+  </div>
+
+</div>
+
+<div class="ai-box">
+  <h3>🤖 AI Soil Recommendation</h3>
+  <p id="aiResult">Analyzing soil...</p>
+</div>
+
+</div> <!-- ✅ dashboard-box end -->
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script type="module" src="dashboard.js"></script>
+</body>
+</html>

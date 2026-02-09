@@ -1,0 +1,92 @@
+.main-container{
+  display:flex;
+  justify-content:space-between;
+}
+
+.left{ width:70%; }
+.right{ width:25%; text-align:center; }
+
+.card{
+  background:#4CAF50;
+  color:white;
+  padding:10px;
+  margin:10px;
+  border-radius:10px;
+  display:flex;
+  gap:10px;
+  align-items:center;
+}
+
+.card img{
+  width:60px;
+  height:60px;
+}
+.thermometer{
+  width:40px;
+  height:250px;
+  border-radius:20px;
+  background:#ddd;
+  margin:auto;
+  position:relative;
+}
+
+.level{
+  width:100%;
+  position:absolute;
+  bottom:0;
+  background:linear-gradient(red,yellow,green);
+  border-radius:20px;
+}
+.ai-box{
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+
+  width: 320px;
+  max-height: 300px;
+  overflow-y: auto;
+
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 15px;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  border-left: 6px solid #4CAF50;
+
+  font-size: 14px;
+  z-index: 1000;
+}
+
+.ai-box h3{
+  margin-top: 0;
+  color: #2e7d32;
+}
+
+#aiResult{
+  line-height: 1.6;
+}
+.ai-box{
+  background: linear-gradient(135deg,#e8f5e9,#ffffff);
+}
+/* 🌾 DASHBOARD BACKGROUND */
+body.dashboard-bg{
+  background-image: url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+/* 📦 GLASS DASHBOARD BOX */
+.dashboard-box{
+  margin: 30px auto;
+  width: 95%;
+  max-width: 1200px;
+
+  background: rgba(255,255,255,0.88);
+  backdrop-filter: blur(10px);
+
+  border-radius: 20px;
+  padding: 25px;
+
+  box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
