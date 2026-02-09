@@ -2,7 +2,7 @@
 #include <Firebase_ESP_Client.h>
 
 /* 1️⃣ WiFi credentials */
-#define WIFI_SSID "Prasanna"
+#define WIFI_SSID "PRASANNA"
 #define WIFI_PASSWORD "12345678"
 
 /* 2️⃣ Firebase project credentials */
